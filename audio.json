@@ -1,0 +1,26 @@
+{
+  "pier": {
+    "seconds": 12.0,
+    "peak_dBFS": -15.51,
+    "rms_dBFS": -45.42,
+    "output_rms_dBFS": -31.63
+  },
+  "rail": {
+    "seconds": 12.0,
+    "peak_dBFS": -9.73,
+    "rms_dBFS": -25.96,
+    "output_rms_dBFS": -24.0
+  },
+  "room": {
+    "seconds": 12.0,
+    "peak_dBFS": -14.62,
+    "rms_dBFS": -34.39,
+    "output_rms_dBFS": -24.0
+  },
+  "draft": {
+    "seconds": 12.0,
+    "peak_dBFS": -41.94,
+    "rms_dBFS": -58.52,
+    "output_rms_dBFS": -24.0
+  }
+}

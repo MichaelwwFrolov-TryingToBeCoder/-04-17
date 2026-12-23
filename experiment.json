@@ -1,0 +1,50 @@
+[
+  {
+    "version": "A",
+    "flags": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      false
+    ],
+    "score": 5
+  },
+  {
+    "version": "B",
+    "flags": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "score": 9
+  },
+  {
+    "version": "C",
+    "flags": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "score": 10
+  }
+]

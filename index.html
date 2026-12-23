@@ -1,0 +1,16 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#061b24"><title>Эфир 04:17 — Радиоархив «Тихая»</title><style>/*STYLE*/</style></head>
+<body><main><div class="sky"></div>
+<header><div class="brand"><svg viewBox="0 0 42 38" width="38" height="38" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round"><path d="M3 16v6m6-12v18M15 5v28M21 13v12M27 3v32M33 10v18m6-12v6"/></svg> ТИХАЯ</div>
+<nav><button id="log"><svg viewBox="0 0 24 24"><path d="M5 4h15v16H5zM2 8h5m-5 4h5m-5 4h5M10 9h6m-6 4h4"/></svg>Журнал <span id="count"></span></button><button id="lab"><svg viewBox="0 0 24 24"><path d="M5 3v4m0 4v10M12 3v10m0 4v4M19 3v6m0 4v8"/><circle cx="5" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="19" cy="11" r="2"/></svg>Лаборатория</button><button id="info" aria-label="О проекте">i</button></nav></header>
+<section class="story"><div class="eyebrow"><i></i> Интерактивная радиоповесть</div>
+<h1>ЭФИР <em>04:17</em></h1>
+<p id="intro">Станция «Тихая» молчала сорок лет. Сегодня в&nbsp;04:17 приёмник поймал три сигнала. Узнайте, что их связывает.</p></section>
+<section class="radio" aria-label="Приёмник">
+<div class="topline"><span id="status">Поиск частоты</span><div id="lights"></div></div>
+<div class="panel"><div class="freq"><output id="value" for="tune"></output> <small>МГц</small></div>
+<div id="dial"><div id="ticks"></div><div id="pins"></div><div id="needle"></div><input id="tune" aria-label="Частота в мегагерцах" type="range" min="880" max="1080" step="1" value="880"></div>
+<button class="cta" id="go">Найти сигнал</button></div>
+</section>
+<footer><span id="tip">Нажмите на метку шкалы или начните поиск</span><span class="vol"><button id="mute" aria-label="Выключить звук"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button><input id="volume" aria-label="Громкость" type="range" value="75" min="0" max="100"></span></footer>
+</main><dialog id="modal" aria-labelledby="heading"><button aria-label="Закрыть" id="close">×</button><article></article></dialog>
+<script>const media=/*FILES*/;const brief=/*PROMPTS*/;</script><script>/*MODEL*/</script><script>/*APP*/</script></body></html>
